@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias - Entrenamiento Deportivo</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            padding-top: 80px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .news-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border);
+            border-radius: 1rem;
+            padding: 1.5rem;
+            transition: transform 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .news-card:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent);
+            background-color: rgba(255, 255, 255, 0.08);
+        }
+
+        .news-header {
+            margin-bottom: 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 1rem;
+        }
+
+        .news-publication {
+            font-family: 'Times New Roman', serif;
+            color: var(--text-secondary);
+            font-style: italic;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .news-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--accent);
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .news-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+            line-height: 1.3;
+        }
+
+        .news-subtitle {
+            font-size: 1rem;
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+
+        .news-body {
+            line-height: 1.6;
+            color: #d1d5db;
+            font-size: 0.95rem;
+            flex-grow: 1;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-secondary);
+            text-decoration: none;
+            margin-bottom: 2rem;
+            transition: color 0.2s;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        .source-badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent);
+            padding: 0.2rem 0.6rem;
+            border-radius: 0.4rem;
+            font-size: 0.75rem;
+            border: 1px solid rgba(56, 189, 248, 0.2);
+        }
+
+        .date-badge {
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <a href="../index.html" class="back-link">← Volver al Inicio</a>
+        <h1
+            style="text-align: center; margin-bottom: 3rem; font-size: 2.5rem; background: linear-gradient(to right, #fff, #94a3b8); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+            Noticias Recientes</h1>
+
+        <div class="news-grid">
+
+            <!-- 5 Dic -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 5 de Diciembre de 2025</span><span
+                            class="source-badge">PanAm Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Nadador Panamericano Rompe Récord Continental en el Mundial (25m)</h2>
+                <div class="news-body">Un destacado nadador de Brasil logró establecer un nuevo récord continental en la
+                    prueba de 400 metros estilo libre en piscina corta. El logro resalta el crecimiento del fondo de la
+                    natación americana en el escenario global.</div>
+            </article>
+
+            <!-- 4 Dic -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 4 de Diciembre de 2025</span><span
+                            class="source-badge">Liga de Bogotá</span></div>
+                </div>
+                <h2 class="news-title">La Liga de Natación de Bogotá Inaugura Centro de Monitoreo Biométrico</h2>
+                <div class="news-body">Nueva tecnología será utilizada para optimizar la preparación de nadadores de
+                    alto rendimiento, permitiendo análisis detallados de técnica y fatiga muscular en tiempo real.</div>
+            </article>
+
+            <!-- 3 Dic -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 3 de Diciembre de 2025</span><span
+                            class="source-badge">European Aquatics</span></div>
+                </div>
+                <h2 class="news-title">La Velocidad Europea Domina la Primera Jornada de Semifinales</h2>
+                <div class="news-body">Nadadores de Francia e Italia aseguran puestos clave para las finales de 100
+                    metros en el Mundial de Piscina Corta, demostrando la fortaleza del continente en pruebas de
+                    velocidad.</div>
+            </article>
+
+            <!-- 2 Dic -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 2 de Diciembre de 2025</span><span
+                            class="source-badge">FECNA</span></div>
+                </div>
+                <h2 class="news-title">Delegación Colombiana Viaja para Campamento de Altura</h2>
+                <div class="news-body">Los mejores nadadores nacionales inician concentración de preparación para 2026
+                    en el Eje Cafetero, buscando construir base aeróbica y resistencia.</div>
+            </article>
+
+            <!-- 1 Dic -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 1 de Diciembre de 2025</span><span
+                            class="source-badge">World Aquatics</span></div>
+                </div>
+                <h2 class="news-title">El Campeonato Mundial de Natación (25m) Inicia Competencia</h2>
+                <div class="news-body">La primera jornada se enfoca en las pruebas clasificatorias de alta velocidad.
+                    Atletas de más de 100 países participan en el último gran evento de la temporada 2025.</div>
+            </article>
+
+            <!-- 30 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 30 de Noviembre de 2025</span><span
+                            class="source-badge">COC / FECNA</span></div>
+                </div>
+                <h2 class="news-title">Lanzamiento del Programa "Talento Dorado Acuático" para 2026</h2>
+                <div class="news-body">Iniciativa conjunta busca descubrir y apoyar a nadadores con proyección olímpica,
+                    proveyendo seguimiento científico y apoyo nutricional.</div>
+            </article>
+
+            <!-- 29 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 29 de Noviembre de 2025</span><span
+                            class="source-badge">European Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Finaliza la Penúltima Etapa de la Copa del Mundo (25m)</h2>
+                <div class="news-body">Récords nacionales y marcas personales cierran la competición europea de
+                    velocidad, sirviendo como preparación final para el Mundial de diciembre.</div>
+            </article>
+
+            <!-- 28 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 28 de Noviembre de 2025</span><span
+                            class="source-badge">FECNA</span></div>
+                </div>
+                <h2 class="news-title">Colombia Campeón Absoluto en los Juegos Bolivarianos</h2>
+                <div class="news-body">La delegación nacional logra el título general tras una impresionante cosecha de
+                    41 medallas, consolidando el alto nivel competitivo del país en la región.</div>
+            </article>
+
+            <!-- 27 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 27 de Noviembre de 2025</span><span
+                            class="source-badge">World Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Aprobación de Nuevo Traje de Velocidad</h2>
+                <div class="news-body">World Aquatics otorga certificación a nueva tecnología textil para competencias
+                    de alto nivel, cumpliendo con todas las regulaciones de flotabilidad y compresión.</div>
+            </article>
+
+            <!-- 26 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 26 de Noviembre de 2025</span><span
+                            class="source-badge">COC</span></div>
+                </div>
+                <h2 class="news-title">COC Ratifica Beca para Nadador en el Exterior</h2>
+                <div class="news-body">La beca permite a una figura colombiana entrenar y estudiar en Norteamérica,
+                    enfocándose en el desarrollo de fuerza y potencia para los próximos juegos.</div>
+            </article>
+
+            <!-- 25 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 25 de Noviembre de 2025</span><span
+                            class="source-badge">European Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Campeón Mundial de Espalda Cambia de Grupo de Entrenamiento</h2>
+                <div class="news-body">El nadador de élite se traslada a un nuevo centro en Italia para optimizar su
+                    explosividad en la salida y el nado subacuático.</div>
+            </article>
+
+            <!-- 24 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 24 de Noviembre de 2025</span><span
+                            class="source-badge">Liga de Bogotá</span></div>
+                </div>
+                <h2 class="news-title">Jornadas de Pruebas de Control de Fondo en Piscina</h2>
+                <div class="news-body">Nadadores de resistencia son sometidos a evaluaciones físicas y aeróbicas para
+                    medir umbral de lactato y ajustar microciclos de entrenamiento.</div>
+            </article>
+
+            <!-- 23 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 23 de Noviembre de 2025</span><span
+                            class="source-badge">PanAm Aquatics</span></div>
+                </div>
+                <h2 class="news-title">México Sede del Campeonato de Natación Juvenil 2026</h2>
+                <div class="news-body">Guadalajara albergará a los mejores nadadores juveniles del continente,
+                    garantizando condiciones logísticas óptimas para las delegaciones.</div>
+            </article>
+
+            <!-- 22 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 22 de Noviembre de 2025</span><span
+                            class="source-badge">FECNA</span></div>
+                </div>
+                <h2 class="news-title">Joven Promesa de Braza Regresa Tras Fogueo en EE. UU.</h2>
+                <div class="news-body">El nadador nacional cierra exitoso campamento internacional, compitiendo con
+                    equipos de la NCAA y mejorando sus marcas en 100 y 200m braza.</div>
+            </article>
+
+            <!-- 21 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 21 de Noviembre de 2025</span><span
+                            class="source-badge">World Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Cierre de Inscripciones para el Mundial de Piscina Corta</h2>
+                <div class="news-body">Participación récord de países confirmada para el evento de diciembre. La lista
+                    incluye a la mayoría de campeones mundiales y olímpicos.</div>
+            </article>
+
+            <!-- 20 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 20 de Noviembre de 2025</span><span
+                            class="source-badge">PanAm Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Revisión de Metodologías de Entrenamiento de Braza</h2>
+                <div class="news-body">Entrenadores de la región analizan tácticas para mejorar el rendimiento en estilo
+                    pecho, enfocándose en nado subacuático y eficiencia de patada.</div>
+            </article>
+
+            <!-- 19 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 19 de Noviembre de 2025</span><span
+                            class="source-badge">European Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Mayor Inversión en Detección de Fraude Tecnológico</h2>
+                <div class="news-body">Se aumentan los controles en trajes de baño y timing para garantizar el juego
+                    limpio y la credibilidad de los récords.</div>
+            </article>
+
+            <!-- 18 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 18 de Noviembre de 2025</span><span
+                            class="source-badge">FECNA</span></div>
+                </div>
+                <h2 class="news-title">Nadador Colombiano Inicia Campamento de Altura</h2>
+                <div class="news-body">Especialista en fondo se prepara en instalaciones nacionales para mejorar
+                    capacidad aeróbica antes de gira internacional.</div>
+            </article>
+
+            <!-- 17 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 17 de Noviembre de 2025</span><span
+                            class="source-badge">World Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Campeón Olímpico Prepara Regreso en Piscina Corta</h2>
+                <div class="news-body">Reconocido nadador de estilo libre confirma participación en la última Copa del
+                    Mundo, probando nuevas estrategias de velocidad.</div>
+            </article>
+
+            <!-- 16 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 16 de Noviembre de 2025</span><span
+                            class="source-badge">Liga de Bogotá</span></div>
+                </div>
+                <h2 class="news-title">Promesa de Bogotá Rompe Récord Metropolitano Juvenil</h2>
+                <div class="news-body">Logro destacado en la prueba de 100 metros espalda subraya el trabajo de
+                    formación de talentos en la capital.</div>
+            </article>
+
+            <!-- 15 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 15 de Noviembre de 2025</span><span
+                            class="source-badge">PanAm Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Finaliza Campamento de Desarrollo en el Caribe</h2>
+                <div class="news-body">Seminario intensivo para entrenadores con enfoque en metodologías de velocidad y
+                    análisis biomecánico.</div>
+            </article>
+
+            <!-- 14 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 14 de Noviembre de 2025</span><span
+                            class="source-badge">FECNA</span></div>
+                </div>
+                <h2 class="news-title">Confirmada Sede del Próximo Campeonato Nacional Interligas</h2>
+                <div class="news-body">El mayor evento de natación de carreras de Colombia se realizará en una ciudad
+                    principal, reuniendo a los mejores del país.</div>
+            </article>
+
+            <!-- 13 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 13 de Noviembre de 2025</span><span
+                            class="source-badge">World Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Reformas de Clasificación para Pruebas de Fondo</h2>
+                <div class="news-body">Ajustes en los estándares de tiempo para 800m y 1500m buscan equilibrar el nivel
+                    competitivo en los próximos Mundiales.</div>
+            </article>
+
+            <!-- 12 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 12 de Noviembre de 2025</span><span
+                            class="source-badge">COC</span></div>
+                </div>
+                <h2 class="news-title">Comité Olímpico Evalúa Desempeño del Ciclo 2025</h2>
+                <div class="news-body">Reunión de alto nivel con FECNA para analizar resultados y proyectar el futuro de
+                    la natación de carreras colombiana.</div>
+            </article>
+
+            <!-- 11 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 11 de Noviembre de 2025</span><span
+                            class="source-badge">European Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Medallista Húngaro Reafirma Enfoque en Medley</h2>
+                <div class="news-body">Nadador de élite inicia entrenamiento de invierno con énfasis en la técnica de
+                    transición entre estilos.</div>
+            </article>
+
+            <!-- 10 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 10 de Noviembre de 2025</span><span
+                            class="source-badge">World Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Abierta Votación para Atletas del Año</h2>
+                <div class="news-body">El público puede elegir a los nadadores más destacados de 2025, celebrando la
+                    excelencia global en el deporte.</div>
+            </article>
+
+            <!-- 9 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 9 de Noviembre de 2025</span><span
+                            class="source-badge">FECNA</span></div>
+                </div>
+                <h2 class="news-title">Capacitación para Jueces Nacionales</h2>
+                <div class="news-body">Seminario de actualización de reglas técnicas busca elevar la calidad del
+                    arbitraje y garantizar la equidad deportiva.</div>
+            </article>
+
+            <!-- 8 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 8 de Noviembre de 2025</span><span
+                            class="source-badge">USA Swimming</span></div>
+                </div>
+                <h2 class="news-title">Nadadores Universitarios Imponen Marcas en Medley</h2>
+                <div class="news-body">Programas de la NCAA demuestran alto nivel en pruebas combinadas, mostrando
+                    consistencia en los cuatro estilos.</div>
+            </article>
+
+            <!-- 7 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 7 de Noviembre de 2025</span><span
+                            class="source-badge">European Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Calendario de Aguas Abiertas 2026</h2>
+                <div class="news-body">Se revelan las sedes para la serie de Copas Europeas de Fondo, con enfoque en
+                    maratones de larga distancia.</div>
+            </article>
+
+            <!-- 6 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 6 de Noviembre de 2025</span><span
+                            class="source-badge">World Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Revisión de Protocolos de Seguridad en Piscinas</h2>
+                <div class="news-body">Nuevas directrices para supervisión y rescate buscan asegurar un entorno seguro
+                    para todos los atletas en competencia.</div>
+            </article>
+
+            <!-- 4 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 4 de Noviembre de 2025</span><span
+                            class="source-badge">European Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Reglas de Clasificación para Campeonato Juvenil</h2>
+                <div class="news-body">Se confirman tiempos mínimos y normas para el verano 2026, asegurando que solo
+                    los mejores representen a sus países.</div>
+            </article>
+
+            <!-- 3 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 3 de Noviembre de 2025</span><span
+                            class="source-badge">Liga de Bogotá</span></div>
+                </div>
+                <h2 class="news-title">Cierre de Temporada con Festival Metropolitano</h2>
+                <div class="news-body">Evento enfocado en categorías infantiles y menores permitirá la captación de
+                    nuevos talentos en la capital.</div>
+            </article>
+
+            <!-- 2 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 2 de Noviembre de 2025</span><span
+                            class="source-badge">PanAm Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Desarrollo de Talento Juvenil en Latinoamérica</h2>
+                <div class="news-body">Informe destaca éxito de campamentos de estilos, con mejoras notables en técnicas
+                    de viraje y consistencia en media distancia.</div>
+            </article>
+
+            <!-- 1 Nov -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 1 de Noviembre de 2025</span><span
+                            class="source-badge">World Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Inscripciones Abiertas para Mundial de Piscina Corta</h2>
+                <div class="news-body">Federaciones inician proceso para registrar atletas en el evento que cierra el
+                    año calendario.</div>
+            </article>
+
+            <!-- 31 Oct -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 31 de Octubre de 2025</span><span
+                            class="source-badge">FECNA</span></div>
+                </div>
+                <h2 class="news-title">Modificación del Calendario de Eventos</h2>
+                <div class="news-body">Ajustes logísticos en fechas de próximos campeonatos nacionales buscan garantizar
+                    mejores condiciones para los deportistas.</div>
+            </article>
+
+            <!-- 30 Oct -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 30 de Octubre de 2025</span><span
+                            class="source-badge">European Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Gestión de Cargas: Tema Central de Conferencia Técnica</h2>
+                <div class="news-body">Entrenadores discuten estrategias para equilibrar volumen de entrenamiento y
+                    recuperación post-Juegos Olímpicos.</div>
+            </article>
+
+            <!-- 29 Oct -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 29 de Octubre de 2025</span><span
+                            class="source-badge">World Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Fechas Clave del Calendario 2026</h2>
+                <div class="news-body">Se confirman sedes y fechas para la Copa del Mundo, permitiendo planificación
+                    temprana para federaciones y atletas.</div>
+            </article>
+
+            <!-- 28 Oct -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 28 de Octubre de 2025</span><span
+                            class="source-badge">IPD Perú</span></div>
+                </div>
+                <h2 class="news-title">Lima Sede de la Serie Mundial de Para Natación</h2>
+                <div class="news-body">La Videna recibe a atletas internacionales en torneo clave para el ranking global
+                    de natación adaptada.</div>
+            </article>
+
+            <!-- 27 Oct -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 27 de Octubre de 2025</span><span
+                            class="source-badge">USA Swimming</span></div>
+                </div>
+                <h2 class="news-title">Universitarios Dominan Pruebas de Estilo Libre</h2>
+                <div class="news-body">Inicio de temporada NCAA registra marcas significativas en velocidad y media
+                    distancia, mostrando calidad del talento emergente.</div>
+            </article>
+
+            <!-- 26 Oct -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">The Daily Aquatic Standard</span>
+                    <div class="news-meta"><span class="date-badge">📅 26 de Octubre de 2025</span><span
+                            class="source-badge">World Aquatics</span></div>
+                </div>
+                <h2 class="news-title">Campeón Mundial Bate Récord Nacional en 400m Libre</h2>
+                <div class="news-body">Léon Marchand demuestra versatilidad y mejora en estilo libre durante evento
+                    preparatorio en Europa.</div>
+            </article>
+
+            <!-- 25 Oct -->
+            <article class="news-card">
+                <div class="news-header">
+                    <span class="news-publication">El Récord Acuático</span>
+                    <div class="news-meta"><span class="date-badge">📅 25 de Octubre de 2025</span><span
+                            class="source-badge">MinDeporte Colombia</span></div>
+                </div>
+                <h2 class="news-title">Para natación Domina Final Nacional de Intercolegiados</h2>
+                <div class="news-body">Disciplina destacada con participación de 41 jóvenes atletas, reafirmando el
+                    papel de los juegos como semillero paralímpico.</div>
+            </article>
+
+        </div>
+    </div>
+</body>
+
+</html>
